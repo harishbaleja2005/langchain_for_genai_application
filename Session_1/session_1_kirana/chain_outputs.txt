@@ -1,0 +1,40 @@
+=== Tone: Friendly | Product: Kutch Organic Tur Dal ===
+Input : {"product_name": "Kutch Organic Tur Dal", "price_inr": 175, "pack_size": "1 kg", "tone": "Friendly"}
+Output: Bring home fresh Kutch Organic Tur Dal! Tasty 1 kg pack for hearty family meals, just Rs 175.
+
+=== Tone: Friendly | Product: Gir Cow A2 Ghee ===
+Input : {"product_name": "Gir Cow A2 Ghee", "price_inr": 650, "pack_size": "500 ml", "tone": "Friendly"}
+Output: Spoon up rich Gir Cow A2 Ghee! Pure 500 ml jar full of homely aroma for Rs 650.
+
+=== Tone: Friendly | Product: Saurashtra Groundnut Oil ===
+Input : {"product_name": "Saurashtra Groundnut Oil", "price_inr": 210, "pack_size": "1 L", "tone": "Friendly"}
+Output: Cook happy with Saurashtra Groundnut Oil! Light 1 L pack perfect for crispy snacks at Rs 210.
+
+=== Tone: Friendly | Product: Royal Aged Basmati Rice ===
+Input : {"product_name": "Royal Aged Basmati Rice", "price_inr": 590, "pack_size": "5 kg", "tone": "Friendly"}
+Output: Fluffy, fragrant feasts start here! Grab Royal Aged Basmati Rice (5 kg family bag) for Rs 590.
+
+=== Tone: Friendly | Product: Wagh Bakri Masala Tea ===
+Input : {"product_name": "Wagh Bakri Masala Tea", "price_inr": 240, "pack_size": "500 g", "tone": "Friendly"}
+Output: Warm up your mornings with Wagh Bakri Masala Tea! Bold 500 g chai pack for only Rs 240.
+
+=== Tone: Formal | Product: Kutch Organic Tur Dal ===
+Input : {"product_name": "Kutch Organic Tur Dal", "price_inr": 175, "pack_size": "1 kg", "tone": "Formal"}
+Output: Kutch Organic Tur Dal (1 kg). Unpolished, protein-rich lentils sourced for daily culinary preparation. Priced at Rs 175.
+
+=== Tone: Formal | Product: Gir Cow A2 Ghee ===
+Input : {"product_name": "Gir Cow A2 Ghee", "price_inr": 650, "pack_size": "500 ml", "tone": "Formal"}
+Output: Gir Cow A2 Ghee (500 ml). Traditionally clarified butter offering consistent aroma and nutritional quality. Priced at Rs 650.
+
+=== Tone: Formal | Product: Saurashtra Groundnut Oil ===
+Input : {"product_name": "Saurashtra Groundnut Oil", "price_inr": 210, "pack_size": "1 L", "tone": "Formal"}
+Output: Saurashtra Groundnut Oil (1 L). Filtered groundnut cooking oil suitable for frying and everyday meals. Priced at Rs 210.
+
+=== Tone: Formal | Product: Royal Aged Basmati Rice ===
+Input : {"product_name": "Royal Aged Basmati Rice", "price_inr": 590, "pack_size": "5 kg", "tone": "Formal"}
+Output: Royal Aged Basmati Rice (5 kg). Extra-long grain aged rice ideal for biryani and pulao. Priced at Rs 590.
+
+=== Tone: Formal | Product: Wagh Bakri Masala Tea ===
+Input : {"product_name": "Wagh Bakri Masala Tea", "price_inr": 240, "pack_size": "500 g", "tone": "Formal"}
+Output: Wagh Bakri Masala Tea (500 g). Blended black tea leaves infused with traditional Indian spices. Priced at Rs 240.
+
