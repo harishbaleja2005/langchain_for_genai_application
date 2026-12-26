@@ -1,0 +1,22 @@
+=== Edge-Case Tests for helpdesk_bot.py ===
+
+[Empty question]
+Input: ''
+Bot: Please enter a non-empty question. (0.0 s)
+
+[Whitespace-only question]
+Input: '     '
+Bot: Please enter a non-empty question. (0.0 s)
+
+[Over 300 characters]
+Input: 'What is the fee for Python & Data Science? What is the fee f...'
+Bot: Your question exceeds 300 characters. Please shorten it and try again. (0.0 s)
+
+[Simulated model/network error]
+Input: 'What is the fee for Python & Data Science?'
+Bot: Sorry, the assistant is temporarily unavailable (ConnectionError). Please call the office. (0.0 s)
+
+[Valid unanswerable question]
+Input: 'Do you offer swimming classes?'
+Bot: Please call the office. Thank you for contacting us! (0.0 s)
+
