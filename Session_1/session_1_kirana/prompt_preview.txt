@@ -1,0 +1,60 @@
+--- [Friendly] Kutch Organic Tur Dal ---
+Human: Write a shelf description (at most 20 words) in a Friendly tone for the kirana product:
+Product: Kutch Organic Tur Dal
+Pack Size: 1 kg
+Price: Rs 175
+
+--- [Friendly] Gir Cow A2 Ghee ---
+Human: Write a shelf description (at most 20 words) in a Friendly tone for the kirana product:
+Product: Gir Cow A2 Ghee
+Pack Size: 500 ml
+Price: Rs 650
+
+--- [Friendly] Saurashtra Groundnut Oil ---
+Human: Write a shelf description (at most 20 words) in a Friendly tone for the kirana product:
+Product: Saurashtra Groundnut Oil
+Pack Size: 1 L
+Price: Rs 210
+
+--- [Friendly] Royal Aged Basmati Rice ---
+Human: Write a shelf description (at most 20 words) in a Friendly tone for the kirana product:
+Product: Royal Aged Basmati Rice
+Pack Size: 5 kg
+Price: Rs 590
+
+--- [Friendly] Wagh Bakri Masala Tea ---
+Human: Write a shelf description (at most 20 words) in a Friendly tone for the kirana product:
+Product: Wagh Bakri Masala Tea
+Pack Size: 500 g
+Price: Rs 240
+
+--- [Formal] Kutch Organic Tur Dal ---
+Human: Write a shelf description (at most 20 words) in a Formal tone for the kirana product:
+Product: Kutch Organic Tur Dal
+Pack Size: 1 kg
+Price: Rs 175
+
+--- [Formal] Gir Cow A2 Ghee ---
+Human: Write a shelf description (at most 20 words) in a Formal tone for the kirana product:
+Product: Gir Cow A2 Ghee
+Pack Size: 500 ml
+Price: Rs 650
+
+--- [Formal] Saurashtra Groundnut Oil ---
+Human: Write a shelf description (at most 20 words) in a Formal tone for the kirana product:
+Product: Saurashtra Groundnut Oil
+Pack Size: 1 L
+Price: Rs 210
+
+--- [Formal] Royal Aged Basmati Rice ---
+Human: Write a shelf description (at most 20 words) in a Formal tone for the kirana product:
+Product: Royal Aged Basmati Rice
+Pack Size: 5 kg
+Price: Rs 590
+
+--- [Formal] Wagh Bakri Masala Tea ---
+Human: Write a shelf description (at most 20 words) in a Formal tone for the kirana product:
+Product: Wagh Bakri Masala Tea
+Pack Size: 500 g
+Price: Rs 240
+
