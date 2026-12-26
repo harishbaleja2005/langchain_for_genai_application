@@ -1,0 +1,14 @@
+=== Apex Horizon Coaching Academy — Helpdesk Bot (First Run) ===
+Type 'exit' to quit.
+
+You: What is the fee for Python & Data Science?
+Bot: The fee for the Python & Data Science course is Rs 24,000 for 4 months.
+
+You: What are the timings for the Morning Batch?
+Bot: The Morning Batch runs from 7:00 AM to 9:00 AM (Mon-Sat).
+
+You: How long is the Spoken English & Interview Prep course?
+Bot: Spoken English & Interview Prep is a 2-month course priced at Rs 9,500.
+
+You: exit
+Bot: Goodbye! Have a great day.
