@@ -1,0 +1,11 @@
+question,answer,retrieved_chunk_ids
+What is the monthly tuition fee for Python & Data Science?,"Our flagship Python & Data Science program runs for 4 months with a monthly tuition fee of Rs 6,000, totaling Rs 24,000 before discounts.","C02,C03,C14"
+What is the annual fee and duration of the JEE/NEET Foundation track?,"The JEE/NEET Foundation track spans 12 months at Rs 3,500  NEET Foundation track spans 12 months at Rs 3,500 per month (Rs 42,000 annually).","C03,C04,C07"
+How much is the Spoken English & Interview Prep program?,"For learners focused on communication, our Spoken English & Interview Prep program runs for 2 months at Rs 4,750 per month (Rs 9,500 total).","C05,C02,C01"
+What is the maximum combined sibling and duration discount?,Families enrolling more than one child qualify for a 10 percent sibling discount.,"C06,C07,C16"
+What are the timings for the Morning Batch and Afternoon Batch?,The Morning Batch runs from 7:00 AM to 9:00 AM for early risers and Class 12 droppers.,"C08,C02,C09"
+What minimum quarterly attendance percentage is required?,quarterly attendance.,"C10,C09,C11"
+When are the three grand mock exams scheduled in 2027?,"Three grand mock exams take place on 10 January 2027, 24 January 2027, and 7 February 2027.","C12,C11,C01"
+Within how many working days are approved refunds settled via NEFT?,Approved refunds settle via NEFT within 12 working days.,"C16,C15,C11"
+Does the academy provide hostel accommodation for outstation students?,"For the 2026-2027 academic session starting 15 June 2026, our academy prepares students for board examinations, national entrance tests, and practical technology careers through str  5 working days.","C01,C12,C17"
+What is the monthly school bus transport fee per student?,Please call the office.,"C02,C07,C17"
