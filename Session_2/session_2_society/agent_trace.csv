@@ -1,0 +1,7 @@
+question,expected_tool,chosen_tool,tool_correct,answer
+What are the total maintenance dues for 40 flats at Rs 1500 each?,calculator,calculator,1,"60000 (Rs 60,000 total for 40 flats at Rs 1,500 each)."
+"Add the Rs 60,000 monthly dues and a Rs 5,000 garden fund contribution.",calculator,calculator,1,"65000 (Rs 65,000 combined total)."
+Multiply 12 months by Rs 1800 monthly maintenance per flat.,calculator,calculator,1,"21600 (Rs 21,600 annual maintenance per flat)."
+What is the society rule for guest parking?,rule_lookup,rule_lookup,1,Guest vehicles must be parked only in the designated visitor bay near Gate 2 and cannot stay overnight without committee approval.
+When is the municipal water supply timing in our society?,rule_lookup,rule_lookup,1,Municipal water supply runs twice daily from 6:00 AM to 8:30 AM and from 6:00 PM to 8:00 PM across Blocks A to D.
+Hello! Who are you and how can you help residents?,none,none,1,"Hello! I am the assistant for Surya Kiran Residency Co-op Housing Society. I can calculate maintenance dues and look up society rules for parking, water, and visitors."
