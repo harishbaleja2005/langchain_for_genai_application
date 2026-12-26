@@ -1,0 +1,35 @@
+=== Product 1: Kutch Organic Tur Dal ===
+Prompt:
+Write a crisp 20-word shelf description for the kirana store product 'Kutch Organic Tur Dal' (Pack size: 1 kg, Price: Rs 175).
+
+Reply (18 words):
+Protein-rich unpolished Kutch Organic Tur Dal in a 1 kg pack for wholesome daily dals at Rs 175.
+
+=== Product 2: Gir Cow A2 Ghee ===
+Prompt:
+Write a crisp 20-word shelf description for the kirana store product 'Gir Cow A2 Ghee' (Pack size: 500 ml, Price: Rs 650).
+
+Reply (19 words):
+Pure aromatic Gir Cow A2 Ghee in a 500 ml jar, traditionally churned for rich taste at Rs 650.
+
+=== Product 3: Saurashtra Groundnut Oil ===
+Prompt:
+Write a crisp 20-word shelf description for the kirana store product 'Saurashtra Groundnut Oil' (Pack size: 1 L, Price: Rs 210).
+
+Reply (17 words):
+Cold-pressed Saurashtra Groundnut Oil in a 1 L pouch for crisp, healthy Indian cooking at Rs 210.
+
+=== Product 4: Royal Aged Basmati Rice ===
+Prompt:
+Write a crisp 20-word shelf description for the kirana store product 'Royal Aged Basmati Rice' (Pack size: 5 kg, Price: Rs 590).
+
+Reply (18 words):
+Long-grain Royal Aged Basmati Rice in a 5 kg family bag, ideal for fragrant biryanis at Rs 590.
+
+=== Product 5: Wagh Bakri Masala Tea ===
+Prompt:
+Write a crisp 20-word shelf description for the kirana store product 'Wagh Bakri Masala Tea' (Pack size: 500 g, Price: Rs 240).
+
+Reply (19 words):
+Spiced Wagh Bakri Masala Tea in a 500 g pack delivering brisk, comforting aroma every morning at Rs 240.
+
