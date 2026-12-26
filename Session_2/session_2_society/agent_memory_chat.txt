@@ -1,0 +1,19 @@
+=== 4-Turn Conversation Memory Chat (Surya Kiran Residency) ===
+
+Turn 1 - User: What are the dues for 40 flats at Rs 1500 each?
+Turn 1 - Tool: calculator(operation='multiply', a=40, b=1500) -> 60000
+Turn 1 - Assistant: The total monthly maintenance dues for 40 flats at Rs 1,500 each are Rs 60,000.
+
+Turn 2 - User: What if the rate becomes 1800?
+Turn 2 - Tool: calculator(operation='multiply', a=40, b=1800) -> 72000
+Turn 2 - Assistant: If the rate becomes Rs 1,800 per flat, the total dues for 40 flats will be Rs 72,000.
+
+Turn 3 - User: What is the parking rule for guests?
+Turn 3 - Tool: rule_lookup(keyword='parking') -> [parking_guest] ...
+Turn 3 - Assistant: Guest vehicles must be parked only in the designated visitor bay near Gate 2 and cannot stay overnight without committee approval.
+
+Turn 4 - User: Repeat the first total.
+Turn 4 - Tool: none (resolved from conversation memory)
+Turn 4 - Assistant: The first total was Rs 60,000 (for 40 flats at Rs 1,500 each).
+
+Verification ('60000' in last answer without commas): True
