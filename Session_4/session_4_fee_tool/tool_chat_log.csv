@@ -1,0 +1,7 @@
+question,tool_called,answer
+Calculate the total fee for Python & Data Science for 4 months with 0 siblings.,Y,"Using calculate_fee(Python & Data Science, months=4, siblings_enrolled=0), the exact total fee is Rs 22,800."
+What is the total fee for JEE/NEET Foundation for 6 months with 2 siblings?,Y,"Using calculate_fee(JEE/NEET Foundation, months=6, siblings_enrolled=2), the exact total fee is Rs 17,850."
+Calculate the fee for Spoken English & Interview Prep for 3 months with 1 sibling.,Y,"Using calculate_fee(Spoken English & Interview Prep, months=3, siblings_enrolled=1), the exact total fee is Rs 12,112."
+What are the timings for the Morning Batch?,N,The Morning Batch runs from 7:00 AM to 9:00 AM (Mon-Sat).
+What courses do you offer?,N,"We offer Python & Data Science (Rs 6,000/mo), JEE/NEET Foundation (Rs 3,500/mo), and Spoken English & Interview Prep (Rs 4,750/mo)."
+When does the Afternoon Batch run?,N,The Afternoon Batch runs from 3:30 PM to 5:30 PM (Mon-Sat).
