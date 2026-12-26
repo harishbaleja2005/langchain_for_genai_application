@@ -1,0 +1,13 @@
+=== Task 1: 4-Turn Chat with Last-6-Messages Memory ===
+
+Turn 1 - User: Hello! What courses do you offer?
+Turn 1 - Bot : We offer Python & Data Science (Rs 6,000/mo), JEE/NEET Foundation (Rs 3,500/mo), and Spoken English & Interview Prep (Rs 4,750/mo). (msgs_sent=1)
+
+Turn 2 - User: What are the timings for the Morning Batch?
+Turn 2 - Bot : The Morning Batch runs from 7:00 AM to 9:00 AM (Mon-Sat). (msgs_sent=3)
+
+Turn 3 - User: What about the evening batch?
+Turn 3 - Bot : The Evening Batch runs from 6:00 PM to 8:00 PM (Mon-Sat) and covers JEE/NEET Foundation. (msgs_sent=5)
+
+Turn 4 - User: And its fee?
+Turn 4 - Bot : The Evening Batch (JEE/NEET Foundation) monthly fee is Rs 3,500/month. (msgs_sent=6)
