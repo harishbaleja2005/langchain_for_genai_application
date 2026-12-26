@@ -1,0 +1,11 @@
+=== Direct Tool Tests for Surya Kiran Residency Co-op Housing Society ===
+
+--- calculator tool (3 inputs) ---
+1. calculator({'operation': 'multiply', 'a': 40, 'b': 1500}) -> 60000
+2. calculator({'operation': 'multiply', 'a': 40, 'b': 1800}) -> 72000
+3. calculator({'operation': 'add', 'a': 60000, 'b': 5000}) -> 65000
+
+--- rule_lookup tool (3 inputs) ---
+1. rule_lookup({'keyword': 'parking'}) -> [parking_guest] Guest vehicles must be parked only in the designated visitor bay near Gate 2 and cannot stay overnight without committee approval. | [parking_ev] EV charging slots in Basement B1 require prior registration with the society office and carry a flat meter-based charge.
+2. rule_lookup({'keyword': 'water'}) -> [water_timing] Municipal water supply runs twice daily from 6:00 AM to 8:30 AM and from 6:00 PM to 8:00 PM across Blocks A to D. | [water_tanker] Overhead tank cleaning happens on the first Sunday of every quarter; inform the supervisor 24 hours ahead for extra tanker requests.
+3. rule_lookup({'keyword': 'visitors'}) -> [visitors_entry] All non-resident visitors and delivery riders must log their name, flat number, and vehicle number at Gate 1 security. | [visitors_night] Late-night visitor entry after 11:00 PM requires direct intercom confirmation from the host flat resident.
